@@ -9,7 +9,7 @@ export default async function handler(req, res) {
   }
 
   // Формируем URL вручную, чтобы видеть его целиком
-  const url = `https://api.telegram.org/bot\${token}/getMe`;
+  const url = `https://api.telegram.org/bot${token}/getMe`;
   
   // ЭТО ВАЖНО: Эта строка запишет точный адрес в логи Vercel.
   // Мы увидим, есть ли там лишние пробелы.
